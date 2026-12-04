@@ -5,5 +5,8 @@ edition = "2021"
 description = "Read an sshd_config and flag risky settings"
 license = "MIT"
 repository = "https://github.com/subnetsmith/sshdlint"
+readme = "README.md"
+keywords = ["ssh", "sshd", "security", "linter", "hardening"]
+categories = ["command-line-utilities", "config"]
 
 [dependencies]

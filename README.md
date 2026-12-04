@@ -7,7 +7,7 @@ Reads an OpenSSH server config (`sshd_config`) and lists the risky settings in i
 ## Install
 
 ```
-cargo install --git https://github.com/subnetsmith/sshdlint
+cargo install sshdlint
 ```
 
 No Rust? Download a ready-to-run program for Linux, Windows or macOS from [Releases](https://github.com/subnetsmith/sshdlint/releases/latest).
