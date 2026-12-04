@@ -1,5 +1,7 @@
 # sshdlint
 
+[![tests](https://github.com/subnetsmith/sshdlint/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/sshdlint/actions/workflows/ci.yml)
+
 Reads an OpenSSH server config (`sshd_config`) and lists the risky settings in it.
 
 ## Install
@@ -7,6 +9,8 @@ Reads an OpenSSH server config (`sshd_config`) and lists the risky settings in i
 ```
 cargo install --git https://github.com/subnetsmith/sshdlint
 ```
+
+No Rust? Download a ready-to-run program for Linux, Windows or macOS from [Releases](https://github.com/subnetsmith/sshdlint/releases/latest).
 
 ## Use
 
