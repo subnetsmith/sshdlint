@@ -4,6 +4,11 @@
 
 Reads an OpenSSH server config (`sshd_config`) and lists the risky settings in it.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.svg">
+  <img alt="Terminal: sshdlint examples/risky_sshd_config, with its real output on the included sample" src="docs/demo-light.svg">
+</picture>
+
 ## Install
 
 ```

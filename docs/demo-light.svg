@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841" height="401" viewBox="0 0 841 401" role="img" aria-label="sshdlint examples/risky_sshd_config and its output">
+<rect width="841" height="401" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="840" height="400" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<line x1="0.5" y1="40" x2="840.5" y2="40" stroke="#d0d7de"/>
+<circle cx="24" cy="20" r="5" fill="#d0d7de"/><circle cx="42" cy="20" r="5" fill="#d0d7de"/><circle cx="60" cy="20" r="5" fill="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13">
+<text x="32" y="77" xml:space="preserve"><tspan fill="#1a7f37">$</tspan> <tspan fill="#1f2328" font-weight="700">sshdlint examples/risky_sshd_config</tspan></text>
+<text x="32" y="96" fill="#1f2328" xml:space="preserve"><tspan fill="#cf222e" font-weight="700">HIGH</tspan>    line 4    PermitRootLogin yes: root can log in with a password; use 'no' or</text>
+<text x="32" y="115" fill="#1f2328" xml:space="preserve">                  'prohibit-password'</text>
+<text x="32" y="134" fill="#1f2328" xml:space="preserve"><tspan fill="#cf222e" font-weight="700">HIGH</tspan>    line 15   PermitEmptyPasswords yes (in Match block at line 14): accounts with an empty</text>
+<text x="32" y="153" fill="#1f2328" xml:space="preserve">                  password can log in</text>
+<text x="32" y="172" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  line 5    PasswordAuthentication yes: passwords can be guessed by bots; prefer keys and set</text>
+<text x="32" y="191" fill="#1f2328" xml:space="preserve">                  this to 'no'</text>
+<text x="32" y="210" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  line 8    Ciphers +aes128-cbc,3des-cbc: weak algorithms: aes128-cbc, 3des-cbc</text>
+<text x="32" y="229" fill="#1f2328" xml:space="preserve"><tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  line 9    MACs hmac-sha2-256,hmac-md5: weak algorithms: hmac-md5</text>
+<text x="32" y="248" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">LOW</tspan>     line 2    Include /etc/ssh/sshd_config.d/*.conf was not followed; check those files too,</text>
+<text x="32" y="267" fill="#1f2328" xml:space="preserve">                  they can override this one</text>
+<text x="32" y="286" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">LOW</tspan>     line 6    MaxAuthTries 10: 10 password tries per connection; 3 or 4 slows guessing</text>
+<text x="32" y="305" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">LOW</tspan>     line 7    X11Forwarding yes: X11 forwarding lets a compromised server reach your desktop;</text>
+<text x="32" y="324" fill="#1f2328" xml:space="preserve">                  turn off if unused</text>
+<text x="32" y="343" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">LOW</tspan>     line 12   PasswordAuthentication set again, but sshd keeps the first value (line 5); this</text>
+<text x="32" y="362" fill="#1f2328" xml:space="preserve">                  line does nothing</text>
+<text x="32" y="381" fill="#59636e" xml:space="preserve">9 finding(s): 2 high, 3 medium, 4 low</text>
+</g>
+</svg>
